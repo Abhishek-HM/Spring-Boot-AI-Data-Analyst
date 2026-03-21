@@ -80,3 +80,7 @@ This project is a Spring Boot + MongoDB + Gemini AI proof of concept that conver
     Export insights to PDF/Excel.
     
     User authentication.
+
+Kaggle Sample DataSet: 
+    
+    https://www.kaggle.com/datasets/tanayatipre/store-sales-forecasting-dataset?resource=download
