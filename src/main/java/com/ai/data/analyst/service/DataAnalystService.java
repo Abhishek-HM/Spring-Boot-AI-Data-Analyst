@@ -118,7 +118,7 @@ public class DataAnalystService {
      * @throws IllegalArgumentException if the date format is unsupported
      */
     private LocalDate parseDate(String dateStr) {
-        String[] formats = {"dd/MM/yyyy", "dd-MM-yyyy", "MM/dd/yyyy", "M/dd/yyyy"};
+        String[] formats = {"dd/MM/yyyy", "dd-MM-yyyy", "MM/dd/yyyy", "M/dd/yyyy", "M/d/yyyy"};
         for (String format : formats) {
             try {
                 return LocalDate.parse(dateStr, DateTimeFormatter.ofPattern(format));
